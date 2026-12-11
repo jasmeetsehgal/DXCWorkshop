@@ -28,3 +28,12 @@ Claude Code loads this file at the start of every session. Keep it short and spe
 - Only a person approves a payment, by running the approve command in their own terminal.
 - Agents never run the approve command, never simulate it, and never write approvals to the record file directly.
 - An approval needs a person's name, a reason, and the evidence pointers that support it.
+
+## Team and order of work
+
+- The Coordinator is your main Claude Code session. It takes each invoice in turn, from invoices/incoming, and hands it to the Reader, then to the Checker. It writes a short summary at the end.
+- The Reader (reader agent) reads one file and records its five fields with sources. It sends back one line.
+- The Checker (checker agent) checks one recorded invoice, applies the routing table in order and sets its queue. It sends back one line.
+- A person approves payments, in their own terminal, and no agent does.
+- Workers send back short answers. Nothing is sent back in full unless the Coordinator asks.
+
