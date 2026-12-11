@@ -1,2 +1,0 @@
-# Python 3.10 or newer. Stay on the 1.x line: 2.x renamed FastMCP and needs Python 3.11+.
-mcp>=1.30,<2

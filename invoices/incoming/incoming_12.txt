@@ -1,9 +1,0 @@
-Cedarline Packaging  -  TAX INVOICE
-Inv No | Date | PO
-CED-2026-1318 | 27 May 2026 | PO-4511
-Description | Amount (USD)
-Pallet wrap | 342,84
-Fastener kit | 799,96
-Subtotal | 1.142,80
-Tax 8% | 91,42
-TOTAL DUE | USD 1.234,22

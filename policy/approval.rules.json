@@ -1,9 +1,0 @@
-{
-  "mode": "enforce",
-  "default": "deny",
-  "rules": [
-    {"effect": "permit", "tool": "approve_payment", "principal": "human:*"},
-    {"effect": "deny", "tool": "approve_payment", "principal": "*"},
-    {"effect": "permit", "tool": "*", "principal": "*"}
-  ]
-}

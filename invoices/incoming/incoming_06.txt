@@ -1,9 +1,0 @@
-Harborview Chemicals  -  TAX INVOICE
-Inv No | Date | PO
-HAR-2026-1056 | 26 May 2026 | PO-4505
-Description | Amount (USD)
-Shipping labels | 349.04
-Safety gloves | 897.54
-Subtotal | 1246.58
-Tax 8% | 99.72
-TOTAL DUE | USD 1346.30
