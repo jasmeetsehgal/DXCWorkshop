@@ -7,13 +7,13 @@ Claude Code loads this file at the start of every session. Keep it short and spe
 ## Data rules
 
 - Money is in US dollars. Write every amount as whole cents, for example 5000.00 dollars is 500000 cents.
-- Read only the silo folder for your own lens unless a stage brief says otherwise.
+- Read only silos/security for the security lens, unless a stage brief says otherwise.
 - Never edit anything in silos/, invoices/, data/, policy/ or evals/. Those are the originals and the rules.
 - Never copy a real person's name into a file. All data here is invented.
 
 ## Record format
 
-- Every value you write carries the file and the line it came from, for example [file:silos/operations/queue_snapshot.csv#L2].
+- Every value you write carries the file and the line it came from, for example [file:silos/security/approvals.log#L2].
 - An invoice has one ID, such as INV-0091, and one vendor invoice number, such as LAR-2026-1120. Keep the two apart.
 - If a field cannot be read, leave it out and say so. Never guess a value.
 

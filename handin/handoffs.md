@@ -1,6 +1,6 @@
-# Hand-offs (Operations lens)
+# Hand-offs (Security lens)
 
-- Planning to Operations: the current PO amounts and invoice amounts for Q-0001 to Q-0009, sent as a record pointer or a short note.
-- Security to Operations: who approved Q-0011 and why, sent as approval pointers such as [appr:APR-n].
-- Support to Operations: which vendor contact confirmed a missing PO for Q-0010, sent as an email pointer.
-- Planning to Operations: the date the routing rules last changed, sent as the rule version in the shared record.
+- Operations to Security: which queue each approved item went to, sent as a queue ID from silos/operations/queue_snapshot.csv.
+- Planning to Security: the invoice amount behind each approval, sent as an invoice ID in the shared record.
+- Support to Security: which vendor contact confirmed each "exception reviewed and cleared" approval, sent as an email pointer.
+- Operations to Security: which rule version was live on 2026-04-11 and 2026-04-27, when R-03 and R-05 were edited, sent as a rule version in the shared record.
