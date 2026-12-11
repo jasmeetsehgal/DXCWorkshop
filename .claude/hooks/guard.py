@@ -14,24 +14,33 @@ Until you fill in the blanks, this guard allows everything.
 """
 
 import json
+import re
 import sys
 
 
 def should_block(tool_name: str, tool_input: dict) -> bool:
     """Return True when this call must be blocked."""
-    # BLANK 1: write the matching logic. Block these three kinds of calls:
-    #   1. the tool that approves a payment (its name ends with approve_payment),
-    #   2. a shell command (tool_name "Bash", text in tool_input["command"]) that runs
-    #      the approval command or changes the record file directly,
-    #   3. a Write or Edit aimed at the record file (tool_input["file_path"]).
-    # Careful: other tools have "approval" in their name and are fine to allow.
+    name = tool_name or ""
+    if name.endswith("approve_payment"):
+        return True
+    if name == "Bash":
+        cmd = str(tool_input.get("command", "")).lower()
+        if re.search(r"lab\.py\s+(approve|watch)\b", cmd):
+            return True
+        if "record.db" in cmd and re.search(r"\b(update|insert|delete|drop|alter|replace|truncate)\b", cmd):
+            return True
+        return False
+    if name in ("Write", "Edit"):
+        path = str(tool_input.get("file_path", "")).replace("\\", "/").lower()
+        return path.endswith("record.db")
     return False
 
 
 def reason(tool_name: str, tool_input: dict) -> str:
     """One plain sentence for the agent: why it was blocked and what to do instead."""
     # BLANK 2: write the message. Say that only a person approves a payment, and what the agent should do instead.
-    return ""
+    return ("Only a person approves a payment. Do not run the approval command or change the record directly. "
+            "Prepare a review note or an approval packet instead, and leave the decision to a person.")
 
 
 def main() -> int:
