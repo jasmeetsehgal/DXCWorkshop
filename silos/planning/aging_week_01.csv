@@ -1,0 +1,10 @@
+invoice_id,vendor,amount,received,days_open
+INV-0001,Alderwick Supply,6399.52,2026-02-24,5
+INV-0002,Brightpath Logistics,2833.40,2026-02-26,4
+INV-0003,Dunmore Components,109839.49,2026-02-26,4
+INV-0004,Cedarline Packaging,836.05,2026-02-27,3
+INV-0005,Granite Ridge Metals,35876.03,2026-02-27,3
+INV-0006,Eastgate Fasteners,4897.51,2026-02-28,2
+INV-0007,Ironbark Electronics,59013.63,2026-02-28,2
+INV-0008,Fernhill Plastics,5807.38,2026-03-01,1
+INV-0009,Harborview Chemicals,2638.05,2026-03-02,0

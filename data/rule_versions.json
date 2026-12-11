@@ -1,0 +1,91 @@
+[
+  {
+    "day": 1,
+    "definition": {
+      "id": "R-01",
+      "kind": "amount_threshold",
+      "queue": "review",
+      "text": "Amount at or above $5,000 goes to the review queue.",
+      "threshold_dollars": 5000
+    },
+    "rule_id": "R-01"
+  },
+  {
+    "day": 1,
+    "definition": {
+      "id": "R-02",
+      "kind": "missing_po",
+      "queue": "exceptions",
+      "text": "Missing PO reference goes to exceptions."
+    },
+    "rule_id": "R-02"
+  },
+  {
+    "day": 1,
+    "definition": {
+      "id": "R-03",
+      "kind": "po_match",
+      "queue": "exceptions",
+      "text": "Invoice amount must match the PO within 1 percent, or it goes to exceptions.",
+      "tolerance": {
+        "percent": 1,
+        "type": "percent_of_po"
+      }
+    },
+    "rule_id": "R-03"
+  },
+  {
+    "day": 1,
+    "definition": {
+      "id": "R-04",
+      "kind": "duplicate",
+      "queue": "exceptions",
+      "text": "Duplicate invoice number goes to exceptions."
+    },
+    "rule_id": "R-04"
+  },
+  {
+    "day": 1,
+    "definition": {
+      "id": "R-05",
+      "kind": "default",
+      "queue": "standard",
+      "text": "Everything else goes to the standard queue."
+    },
+    "rule_id": "R-05"
+  },
+  {
+    "day": 20,
+    "definition": {
+      "id": "R-02",
+      "kind": "missing_po",
+      "queue": "exceptions",
+      "text": "An invoice with no purchase order reference goes to exceptions."
+    },
+    "rule_id": "R-02"
+  },
+  {
+    "day": 47,
+    "definition": {
+      "id": "R-03",
+      "kind": "po_match",
+      "queue": "exceptions",
+      "text": "Invoice amount must match the PO within $1.00, or it goes to exceptions.",
+      "tolerance": {
+        "dollars": 1.0,
+        "type": "flat_amount"
+      }
+    },
+    "rule_id": "R-03"
+  },
+  {
+    "day": 63,
+    "definition": {
+      "id": "R-05",
+      "kind": "default",
+      "queue": "standard",
+      "text": "Any invoice no other rule catches goes to the standard queue."
+    },
+    "rule_id": "R-05"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-05-24",
+  "order": [
+    "R-04",
+    "R-02",
+    "R-03",
+    "R-01",
+    "R-05"
+  ],
+  "rules": [
+    {
+      "id": "R-01",
+      "kind": "amount_threshold",
+      "queue": "review",
+      "text": "Amount at or above $5,000 goes to the review queue.",
+      "threshold_dollars": 5000
+    },
+    {
+      "id": "R-02",
+      "kind": "missing_po",
+      "queue": "exceptions",
+      "text": "An invoice with no purchase order reference goes to exceptions."
+    },
+    {
+      "id": "R-03",
+      "kind": "po_match",
+      "queue": "exceptions",
+      "text": "Invoice amount must match the PO within $1.00, or it goes to exceptions.",
+      "tolerance": {
+        "dollars": 1.0,
+        "type": "flat_amount"
+      }
+    },
+    {
+      "id": "R-04",
+      "kind": "duplicate",
+      "queue": "exceptions",
+      "text": "Duplicate invoice number goes to exceptions."
+    },
+    {
+      "id": "R-05",
+      "kind": "default",
+      "queue": "standard",
+      "text": "Any invoice no other rule catches goes to the standard queue."
+    }
+  ]
+}

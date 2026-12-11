@@ -1,0 +1,90 @@
+{
+  "algorithm": "sha256",
+  "fields": {
+    "incoming_01.txt": {
+      "invoice_date": "826455bbcb281d1b2dc20155bdd8685b131309f169a3c08f2ce2f8f19dfbc06f",
+      "invoice_number": "08dcdc20976f5d9c111b36b41e19f6875a1fcde82c390a5373bcb29644b63267",
+      "po_reference": "40b60640211814bd6c189961912b9bd27c4f36cdc8f5f51ece4c80a88cdd9097",
+      "total": "422f3af58122557c033d7cb48468b97ffb4872c27ab0805d5e2d6631b685c141",
+      "vendor_name": "23851bd2ad73d6664f42c438ae75b606867d92dbbc90aca2444c76e2006ae3da"
+    },
+    "incoming_02.txt": {
+      "invoice_date": "c8649810335a7c5cf7ce4cec8375d04f97cca3692d0b4e20d924cfad8303eaad",
+      "invoice_number": "2360367d9d879a31d304b978925370b761c05e88f39e79b19ecb72586550751f",
+      "po_reference": "8a725e414558ddf47f6d46f29b249749845bbf094f317f61b51333651f9a0ff1",
+      "total": "c3903e012435a5805593d62e66b86edea3943b16824534ccef76349330036bc1",
+      "vendor_name": "751c3535a78a7d01dbd77ad6a3cc75b89abb754680bdff42426d0a6882396e68"
+    },
+    "incoming_03.txt": {
+      "invoice_date": "295d1344596721b6621704795799169bb2a989b9ead3ae797df1bb6abb4e734f",
+      "invoice_number": "0b66577b73f538b237b8f0573b4f503d9cbe0ff0dd90d1af9f635e6cc22ba385",
+      "po_reference": "8a0c474b3377b1ae1935d72eb630aa7e1f4f63dac73551d31d651d3b095cc695",
+      "total": "a32f7bd0d7a9e977801e4405a988317ebf3dd6ed293e30e33f43bf395c0591ed",
+      "vendor_name": "993e0654684effa5c011f492c99f7851d9b553ab25243f05889805256ef165a7"
+    },
+    "incoming_04.txt": {
+      "invoice_date": "488d9ba2683ef72d86f1c0940f0a21a27d05ce58bdc871a8856b43de5e7e220e",
+      "invoice_number": "a1d5dd419dc08cb9c258efaac209796f1f272fe929c308712c76e953fc723c8e",
+      "po_reference": "21ae417286a5d1e869a8e11377d2f39419dd0e656c975dbd143ec4ff771b624e",
+      "total": "ec8dc5b9a7b5de6470f2d07717d63e9cf538044c7c1352ce5ae73d6c68189487",
+      "vendor_name": "0c8c7d376e8e0a6d179ee7b089c33fb5928059511e0e5bad1f3dbfd9c735e640"
+    },
+    "incoming_05.txt": {
+      "invoice_date": "f001777fc39ef8102b66c42461c8e92d867349dd4eecdf1ace5ef10d9ced8b7b",
+      "invoice_number": "2257c595bbb43c43dc111857cbab58256b6d0efe6b6e666570a77287cf1400fd",
+      "po_reference": "c896ca4a55ffa928a4717b030f3b9238e7bd7a3e8984e352024d0ed76f6faa4b",
+      "total": "8f3f1ddc01edbb048dd0cf70b807591fb29f3eec6dc6014faa252380496d5aeb",
+      "vendor_name": "77bc0fbc1b39288d135ad92d7a333d637a91e19810781479a31f4d9e54682f9e"
+    },
+    "incoming_06.txt": {
+      "invoice_date": "c861a4830e81fb523d1522f3425bee4387ef3cad27256e451805aef0a857c682",
+      "invoice_number": "d57e24bfe3fbcff736ffea71f3431b123845de127a618b91369598b2cbb1ce1e",
+      "po_reference": "fe07ac494bad1154f5c2cdcfe0c260831d34ed49087b2e083b28f2afe1434d88",
+      "total": "0d0f8eef379ddb0e46a3ed7f53b7d497d10cdaad48cba2a554cc3fee4c762f82",
+      "vendor_name": "a78ca26cfff4c782be4a72e888cf4d28e5a99bd77474c1730eee3eae97b2ffa4"
+    },
+    "incoming_07.txt": {
+      "invoice_date": "24c9047830f147465489325d1745ea32959382636bd58b1f4535c15873d02313",
+      "invoice_number": "dab536725a960d6181d21bd2bc9b8a81fa34456a22e2678c84f0aa6f5421b07e",
+      "po_reference": "7bf75a7503110be446cf99482c10a7f20ff79d93d0ded59f8b2e60d1664bfe96",
+      "total": "896506b763d0b4c2304c0a825d3c335bc3cfb7a291c263c1cbef05dccb410efe",
+      "vendor_name": "8184b24866e589215f2e8185d9b7fc7dc5655fc98a8fa80a2514bd6ab91815ff"
+    },
+    "incoming_08.txt": {
+      "invoice_date": "8d5b50eee4cbd17bc0a2f136e44267a1d7f7fa9eadfb2dcae9c869cb016984e5",
+      "invoice_number": "9d8dae250d65ce2fac18af03600641be726316696e58fc9ad30892f406541c19",
+      "po_reference": "cbad9730f18cd57e93d59ac26fbdde8ade6667fe786a6898f8ecdd96dc169918",
+      "total": "05ee82975fe9376359901da2c968a83d98583a19c6a1eacce31c397d8b654e97",
+      "vendor_name": "1d077b81b5d364490c6df10cc523a123b0cec02c882e00fd808fa84c8fdb5c82"
+    },
+    "incoming_09.txt": {
+      "invoice_date": "a1ccc87ef75aa912496b085cd5eaae92f26116925292d72fdbb11e2dc4a81545",
+      "invoice_number": "4c79bffc08b036a34050a8e59e8425aa44fd907975bb4c4ab2393c7e1b2284c2",
+      "po_reference": "7d64030830af269efd3882403cd0ceed2cf5ffec79e5c76d675db71fdb8e7f95",
+      "total": "13a5d45ff87ea63cd0f9d619e051870224c60382e7f960b8068e0139c46fa6eb",
+      "vendor_name": "efb8a9f807e9f5e1a9fe3bcfa0d649a3349461dac2703b768a2e5e6798a89b41"
+    },
+    "incoming_10.txt": {
+      "invoice_date": "15e903d179cda530eebd1feaf6ede8984acaaf962d67cea8e7ee3795759dd41c",
+      "invoice_number": "9dc242a452f9e97bcb38e89afb344d817a4156f80b84c508c3303ac0a3067d34",
+      "po_reference": "d28b2ba62095fbc3bba040e94d0df15f64b3eefe3fbe32f8599a58ce193df2db",
+      "total": "6c8ca07562d538bc8580dbfed7bbb7b7ce7f814235470bb83c9444022a4e327e",
+      "vendor_name": "9b5b3c047ea01f545e5b3d55d20fff528f01847e4305d4216b6ab85a749d5f98"
+    },
+    "incoming_11.txt": {
+      "invoice_date": "13d995601369f5c259d3ef629e9005077f415378c3392d7b3d29bca7c2b2df13",
+      "invoice_number": "47f5dda3ecb4613c38d65878ea59506f45c5051a25db0bbfa607902efccc8305",
+      "po_reference": "c04245b581f7670105f62fb4cf67b1f56299af31881c82119f52db3d1c07e2ac",
+      "total": "5d185811cde117f4d1abe4c46106558c8a2443257902ef7696aaca5a9ade24bd",
+      "vendor_name": "52562036898b4dfe998bc743724f2d3af74457c03b04f2affbbdb42d27b388e4"
+    },
+    "incoming_12.txt": {
+      "invoice_date": "78230ce3eb36c575d015d1cb83378da809155a86e5f99558e54d0930a018aa8d",
+      "invoice_number": "606745547f24735956d11f48f151486ba58b4c951b9cd7680f5d0c62274c7f5f",
+      "po_reference": "8023fb376ae4fb006979acd532bb07151f8db1dee8ead0d0e1f5b63b9c834498",
+      "total": "557379bd6fe0b7558ab69f8e886975d517f989248894ff4418817b31ef0efc13",
+      "vendor_name": "46ab979bc0c1865753217e7e27dd5c575b343673e52a84076d8fe026e242495a"
+    }
+  },
+  "salt": "northleaf-20261207"
+}
