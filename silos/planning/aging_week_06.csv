@@ -1,0 +1,9 @@
+invoice_id,vendor,amount,received,days_open
+INV-0034,Eastgate Fasteners,4206.61,2026-03-25,12
+INV-0037,Juniper Textiles,5490.83,2026-03-29,4
+INV-0038,Kestrel Tooling,5599.97,2026-03-31,5
+INV-0039,Larkspur Industrial,2748.80,2026-03-31,3
+INV-0040,Alderwick Supply,3595.61,2026-04-01,5
+INV-0041,Brightpath Logistics,5796.94,2026-04-03,3
+INV-0042,Cedarline Packaging,1886.17,2026-04-05,1
+INV-0043,Eastgate Fasteners,891.01,2026-04-05,1

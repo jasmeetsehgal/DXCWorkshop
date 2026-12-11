@@ -1,0 +1,11 @@
+INVOICE
+Vendor: Brightpath Logistics
+Invoice number: BRI-2026-1022
+Invoice date: 2026-05-26
+PO reference: PO-4504
+Currency: USD
+- Pallet wrap: 333.64
+- Safety gloves: 1334.58
+Subtotal: 1668.22
+Tax (8%): 133.45
+Total due: 1801.67

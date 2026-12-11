@@ -1,0 +1,10 @@
+Alderwick Supply  -  TAX INVOICE
+Inv No | Date | PO
+ALD-2026-1140 | 27 May 2026 | PO-4509
+Description | Amount (USD)
+Bearing set | 687.75
+Pallet wrap | 1312.98
+Cleaning supplies | 1125.43
+Subtotal | 3126.16
+Tax 8% | 250.09
+TOTAL DUE | USD 3376.25

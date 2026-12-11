@@ -1,0 +1,11 @@
+INVOICE
+Vendor: Alderwick Supply
+Invoice number: ALD-2026-1136
+Invoice date: 2026-05-25
+PO reference: PO-4500
+Currency: USD
+- Cleaning supplies: 956.62
+- Bearing set: 2032.84
+Subtotal: 2989.46
+Tax (8%): 239.15
+Total due: 3228.61

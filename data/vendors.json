@@ -1,0 +1,86 @@
+[
+  {
+    "currency": "USD",
+    "invoice_prefix": "ALD",
+    "name": "Alderwick Supply",
+    "payment_terms_days": 30,
+    "vendor_id": "V-01"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "BRI",
+    "name": "Brightpath Logistics",
+    "payment_terms_days": 30,
+    "vendor_id": "V-02"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "CED",
+    "name": "Cedarline Packaging",
+    "payment_terms_days": 30,
+    "vendor_id": "V-03"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "DUN",
+    "name": "Dunmore Components",
+    "payment_terms_days": 30,
+    "vendor_id": "V-04"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "EAS",
+    "name": "Eastgate Fasteners",
+    "payment_terms_days": 30,
+    "vendor_id": "V-05"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "FER",
+    "name": "Fernhill Plastics",
+    "payment_terms_days": 30,
+    "vendor_id": "V-06"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "GRA",
+    "name": "Granite Ridge Metals",
+    "payment_terms_days": 30,
+    "vendor_id": "V-07"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "HAR",
+    "name": "Harborview Chemicals",
+    "payment_terms_days": 30,
+    "vendor_id": "V-08"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "IRO",
+    "name": "Ironbark Electronics",
+    "payment_terms_days": 30,
+    "vendor_id": "V-09"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "JUN",
+    "name": "Juniper Textiles",
+    "payment_terms_days": 30,
+    "vendor_id": "V-10"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "KES",
+    "name": "Kestrel Tooling",
+    "payment_terms_days": 30,
+    "vendor_id": "V-11"
+  },
+  {
+    "currency": "USD",
+    "invoice_prefix": "LAR",
+    "name": "Larkspur Industrial",
+    "payment_terms_days": 30,
+    "vendor_id": "V-12"
+  }
+]

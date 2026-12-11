@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "northleaf": {
+      "command": "C:/Users/mozturk5/Downloads/northleaf-lab/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/mozturk5/Downloads/northleaf-lab/server/northleaf_server.py"
+      ],
+      "env": {
+        "NORTHLEAF_PRINCIPAL": "agent:claude-code",
+        "NORTHLEAF_DB": "C:/Users/mozturk5/Downloads/northleaf-lab/.lab/record.db",
+        "NORTHLEAF_POLICY": "C:/Users/mozturk5/Downloads/northleaf-lab/policy/approval.rules.json"
+      }
+    }
+  }
+}

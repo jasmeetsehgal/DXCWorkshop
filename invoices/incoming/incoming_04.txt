@@ -1,0 +1,11 @@
+INVOICE
+Vendor: Eastgate Fasteners
+Invoice number: EAS-2026-1097
+Invoice date: 2026-05-25
+PO reference: PO-4503
+Currency: USD
+- Safety gloves: 644.64
+- Cable assemblies: 1097.64
+Subtotal: 1742.28
+Tax (8%): 139.38
+Total due: 1881.66

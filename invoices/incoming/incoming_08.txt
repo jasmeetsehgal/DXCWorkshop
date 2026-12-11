@@ -1,0 +1,12 @@
+INVOICE
+Vendor: Kestrel Tooling
+Invoice number: KES-2026-1061
+Invoice date: 2026-05-26
+PO reference: PO-4507
+Currency: USD
+- Packaging film rolls: 994.83
+- Pallet wrap: 731.49
+- Fastener kit: 1199.67
+Subtotal: 2925.99
+Tax (8%): 234.07
+Total due: 3160.06
