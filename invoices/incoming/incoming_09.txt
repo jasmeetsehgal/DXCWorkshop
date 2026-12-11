@@ -1,0 +1,13 @@
+To: Accounts Payable, Northleaf
+From: Larkspur Industrial
+
+Dear Accounts Payable team,
+
+Please find our invoice LAR-2026-1148, dated May 27, 2026.
+It covers: Fastener kit (604.36); Cable assemblies (1173.19).
+Tax at 8 percent is 142.20.
+We do not have a purchase order number for this order.
+The total due is USD 1919.75.
+
+Kind regards,
+Larkspur Industrial

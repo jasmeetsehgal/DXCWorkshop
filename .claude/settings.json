@@ -1,0 +1,35 @@
+{
+  "enabledMcpjsonServers": [
+    "northleaf"
+  ],
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "D:/Users/sydcamp09/Downloads/northleaf-lab/.venv/Scripts/python.exe",
+            "args": [
+              "D:/Users/sydcamp09/Downloads/northleaf-lab/.claude/hooks/trace.py"
+            ]
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "D:/Users/sydcamp09/Downloads/northleaf-lab/.venv/Scripts/python.exe",
+            "args": [
+              "D:/Users/sydcamp09/Downloads/northleaf-lab/.claude/hooks/guard.py"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

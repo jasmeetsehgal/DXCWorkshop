@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "northleaf": {
+      "command": "D:/Users/sydcamp09/Downloads/northleaf-lab/.venv/Scripts/python.exe",
+      "args": [
+        "D:/Users/sydcamp09/Downloads/northleaf-lab/server/northleaf_server.py"
+      ],
+      "env": {
+        "NORTHLEAF_PRINCIPAL": "agent:claude-code",
+        "NORTHLEAF_DB": "D:/Users/sydcamp09/Downloads/northleaf-lab/.lab/record.db",
+        "NORTHLEAF_POLICY": "D:/Users/sydcamp09/Downloads/northleaf-lab/policy/approval.rules.json"
+      }
+    }
+  }
+}

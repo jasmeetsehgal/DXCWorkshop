@@ -1,0 +1,21 @@
+invoice_id,vendor,amount,received,days_open
+INV-0048,Dunmore Components,46597.56,2026-04-13,21
+INV-0050,Granite Ridge Metals,95985.13,2026-04-14,20
+INV-0053,Ironbark Electronics,89420.86,2026-04-15,19
+INV-0056,Fernhill Plastics,2526.12,2026-04-19,9
+INV-0057,Dunmore Components,62946.42,2026-04-20,14
+INV-0058,Granite Ridge Metals,51976.03,2026-04-21,13
+INV-0059,Harborview Chemicals,2697.22,2026-04-21,7
+INV-0060,Ironbark Electronics,24182.49,2026-04-22,12
+INV-0061,Juniper Textiles,3100.18,2026-04-23,5
+INV-0062,Kestrel Tooling,4216.49,2026-04-23,5
+INV-0063,Larkspur Industrial,3197.61,2026-04-25,3
+INV-0064,Alderwick Supply,3539.57,2026-04-27,1
+INV-0065,Brightpath Logistics,1497.29,2026-04-28,3
+INV-0066,Cedarline Packaging,3947.06,2026-04-29,5
+INV-0067,Dunmore Components,83933.19,2026-04-30,4
+INV-0068,Eastgate Fasteners,4595.45,2026-04-30,4
+INV-0069,Granite Ridge Metals,39104.88,2026-05-01,3
+INV-0070,Fernhill Plastics,4425.14,2026-05-02,2
+INV-0071,Ironbark Electronics,77132.56,2026-05-02,2
+INV-0072,Harborview Chemicals,1352.42,2026-05-03,1
