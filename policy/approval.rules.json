@@ -1,5 +1,5 @@
 {
-  "mode": "log-only",
+  "mode": "enforce",
   "default": "deny",
   "rules": [
     {"effect": "permit", "tool": "approve_payment", "principal": "human:*"},
